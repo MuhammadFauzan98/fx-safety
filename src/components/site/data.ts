@@ -10,9 +10,9 @@ export const BUSINESS = {
   tagline: "Protecting Lives. Securing Dreams.",
   slogan: "Complete Fire & Protection Safety Solutions",
   contactPerson: "Mohammad Zakir",
-  phones: ["7458023037", "9381215876"],
-  phonesDisplay: ["74580 23037", "93812 15876"],
-  whatsapp: "917458023037",
+  phones: ["9849015876", "9381215876"],
+  phonesDisplay: ["98490 15876", "93812 15876"],
+  whatsapp: "919849015876",
   address:
     "6-97, Shutter No. 2, Opp. Indian Oil Pump, Basaragadi Village, Medchal Malkangiri District, Telangana 501401",
   gstin: "36BIHPJ5131K1Z7",
