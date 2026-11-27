@@ -14,7 +14,7 @@ export const BUSINESS = {
   phonesDisplay: ["98490 15876", "93812 15876"],
   whatsapp: "919849015876",
   address:
-    "6-97, Shutter No. 2, Opp. Indian Oil Pump, Basaragadi Village, Medchal Malkangiri District, Telangana 501401",
+    "6-97, Shutter No. 2, Opp. Indian Oil Pump, Basaragadi Village, Medchal Malkajgiri District, Telangana 501401",
   gstin: "36BIHPJ5131K1Z7",
 };
 
